@@ -6,7 +6,7 @@ A Machine Learning-based Customer Recommendation System that provides personaliz
 The project uses User-Based Collaborative Filtering and Cosine Similarity to identify customers with similar purchasing patterns and recommend products they have not previously purchased.
 
 ## 🚀 Live Application
-[Click beside to try the Customer Recommendation System](https://customer-recommendation-system-7vpr6opvcirrvqi92w5b85.streamlit.app/)
+[Click here to try the Customer Recommendation System](https://customer-recommendation-system-7vpr6opvcirrvqi92w5b85.streamlit.app/)
 
 ## Features
 - Customer selection through an interactive interface.
